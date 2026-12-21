@@ -20,8 +20,9 @@
 - [Block paving contractors Southampton homeowners can question](https://local-business-guides.github.io/test-valley-driveways-ltd-southampton/block-paving-contractors-southampton/): Assess block paving contractors in Southampton for design, base work and upkeep. Call Test Valley Driveways Ltd to discuss your paving plans today.
 - [Driveway Contractors Southampton Homeowners Can Call](https://local-business-guides.github.io/test-valley-driveways-ltd-southampton/driveway-contractors-southampton/): Need a new driveway in Southampton? Ask driveway contractors Southampton about concrete and tarmac options. Call Test Valley Driveways Ltd to discuss your pla
 - [Tarmac Contractors Southampton Property Owners Can Ask](https://local-business-guides.github.io/test-valley-driveways-ltd-southampton/tarmac-contractors-southampton/): Considering a tarmac driveway in Southampton? Ask tarmac contractors Southampton about the installation and what to prepare. Call Test Valley Driveways Ltd to
-- [Block paving installers Southampton for your driveway](https://local-business-guides.github.io/test-valley-driveways-ltd-southampton/block-paving-installers-southampton/): Block paving installers Southampton can help plan a practical driveway layout in Southampton. Call Test Valley Driveways Ltd to discuss your project.
-- [Paving contractors Southampton for driveway work](https://local-business-guides.github.io/test-valley-driveways-ltd-southampton/paving-contractors-southampton/): Paving contractors Southampton can help shape a driveway plan around your home and site. Call Test Valley Driveways Ltd in Southampton to talk through the wor
+
+## Newsroom
+- [Southampton Homeowners Can Explore Driveway Options in New Guide and Podcast](https://local-business-guides.github.io/test-valley-driveways-ltd-southampton/news/2026-12-21-southampton-homeowners-can-explore-driveway/): Test Valley Driveways Ltd has published a guide to driveways in Southampton, with a podcast episode and SoundCloud audio version. (2026-12-21)
 
 ## Pages
 - [Driveways in Southampton](https://local-business-guides.github.io/test-valley-driveways-ltd-southampton/): Get a driveway suited to your property and daily use, installed by a local Southampton paving contractor. Call +442381449720.
@@ -30,3 +31,4 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/test-valley-driveways-ltd-southampton/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/test-valley-driveways-ltd-southampton/news/rss.xml)

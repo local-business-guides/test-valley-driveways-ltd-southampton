@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/test-valley-driveways-ltd-southampton/sitemap.xml
+Sitemap: https://local-business-guides.github.io/test-valley-driveways-ltd-southampton/news-sitemap.xml
